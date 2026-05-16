@@ -1,0 +1,43 @@
+{
+  "name": "FridgeAI — AI Kitchen Companion",
+  "short_name": "FridgeAI",
+  "description": "Turn fridge ingredients into beautiful AI-generated recipes. Nutrition analysis, mood-based cooking, and wellness insights.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFCF7",
+  "theme_color": "#FF5C38",
+  "categories": ["food", "health", "lifestyle"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    {
+      "name": "Generate Recipes",
+      "short_name": "Cook Now",
+      "description": "Instantly generate recipes from your ingredients",
+      "url": "/?action=generate",
+      "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Saved Recipes",
+      "short_name": "Saved",
+      "description": "View your saved recipes",
+      "url": "/?action=saved",
+      "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "FridgeAI — Generate AI recipes from your ingredients"
+    }
+  ]
+}
